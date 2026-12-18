@@ -131,7 +131,7 @@ function MonopolyLandingInner() {
         </div>
 
         <h1 className="text-5xl md:text-6xl font-black tracking-wider uppercase text-center">
-          <span className="text-foreground">MONO</span>
+          <span className="text-foreground">VEXO</span>
           <span className="text-chart-2">POLY</span>
         </h1>
 

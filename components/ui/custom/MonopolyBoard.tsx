@@ -640,7 +640,7 @@ function MonopolyBoardInner({
         <motion.div {...enter(0)} className="order-1 flex shrink-0 items-center justify-between px-1 xl:order-none">
           <div className="flex flex-col">
             <h1 className="text-3xl font-black leading-none tracking-wider uppercase">
-              <span className="text-foreground">MONO</span>
+              <span className="text-foreground">VEXO</span>
               <span className="text-chart-2">POLY</span>
             </h1>
             <span className="mt-1 text-[10px] text-muted-foreground font-semibold tracking-widest uppercase">

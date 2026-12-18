@@ -25,7 +25,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Monopoly",
+  title: "Vexopoly",
   description: "Rule the economy",
 };
 
