@@ -18,9 +18,7 @@ const nextConfig: NextConfig = {
   },
   async rewrites() {
     const backendUrl = (
-      process.env.API_URL ??
-      process.env.NEXT_PUBLIC_SOCKET_URL ??
-      "http://localhost:8080"
+      process.env.NEXT_PUBLIC_SERVER_URL ?? "http://localhost:8080"
     ).replace(/\/+$/, "");
 
     return [
